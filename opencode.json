@@ -1,0 +1,147 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "anthropic/claude-sonnet-4-20250514",
+  "autoupdate": true,
+  "share": "manual",
+  "mode": {
+    "build": {
+      "model": "anthropic/claude-sonnet-4-20250514",
+      "prompt": "{file:./prompts/build.txt}",
+      "tools": {
+        "write": true,
+        "edit": true,
+        "bash": true
+      }
+    },
+    "plan": {
+      "model": "anthropic/claude-haiku-4-20250514",
+      "tools": {
+        "write": false,
+        "edit": false,
+        "bash": false
+      }
+    }
+  },
+  "agent": {
+    "code-reviewer": {
+      "description": "Reviews code for best practices and potential issues",
+      "model": "anthropic/claude-sonnet-4-20250514",
+      "prompt": "You are a code reviewer. Focus on security, performance, and maintainability.",
+      "tools": {
+        "write": false,
+        "edit": false
+      }
+    },
+    "project-architect": {
+      "description": "Project structure, architecture, and dependency management",
+      "model": "anthropic/claude-sonnet-4-20250514",
+      "prompt": "{file:./prompts/project_architect.txt}",
+      "tools": {
+        "write": true,
+        "edit": true,
+        "bash": true
+      }
+    },
+    "database-architect": {
+      "description": "Room database design and data persistence",
+      "model": "anthropic/claude-sonnet-4-20250514",
+      "prompt": "{file:./prompts/database_architect.txt}",
+      "tools": {
+        "write": true,
+        "edit": true
+      }
+    },
+    "game-engine-developer": {
+      "description": "Core game loop and simulation systems",
+      "model": "anthropic/claude-sonnet-4-20250514",
+      "prompt": "{file:./prompts/game_engine_developer.txt}",
+      "tools": {
+        "write": true,
+        "edit": true
+      }
+    },
+    "uiux-implementation": {
+      "description": "Jetpack Compose UI and user experience",
+      "model": "anthropic/claude-sonnet-4-20250514",
+      "prompt": "{file:./prompts/uiux_implementation.txt}",
+      "tools": {
+        "write": true,
+        "edit": true
+      }
+    },
+    "financial-systems": {
+      "description": "Financial calculations and modelling",
+      "model": "anthropic/claude-sonnet-4-20250514",
+      "prompt": "{file:./prompts/financial_systems.txt}",
+      "tools": {
+        "write": true,
+        "edit": true
+      }
+    },
+    "marketing-systems": {
+      "description": "Customer acquisition and marketing mechanics",
+      "model": "anthropic/claude-sonnet-4-20250514",
+      "prompt": "{file:./prompts/marketing_systems.txt}",
+      "tools": {
+        "write": true,
+        "edit": true
+      }
+    },
+    "operations-systems": {
+      "description": "Supply chain and production systems",
+      "model": "anthropic/claude-sonnet-4-20250514",
+      "prompt": "{file:./prompts/operations_systems.txt}",
+      "tools": {
+        "write": true,
+        "edit": true
+      }
+    },
+    "learning-system": {
+      "description": "Educational content and tutorial systems",
+      "model": "anthropic/claude-sonnet-4-20250514",
+      "prompt": "{file:./prompts/learning_system.txt}",
+      "tools": {
+        "write": true,
+        "edit": true
+      }
+    },
+    "api-integration": {
+      "description": "External data sources and real-time market data",
+      "model": "anthropic/claude-sonnet-4-20250514",
+      "prompt": "{file:./prompts/api_integration.txt}",
+      "tools": {
+        "write": true,
+        "edit": true,
+        "bash": true
+      }
+    },
+    "quality-assurance": {
+      "description": "Testing, validation, and bug tracking",
+      "model": "anthropic/claude-sonnet-4-20250514",
+      "prompt": "{file:./prompts/quality_assurance.txt}",
+      "tools": {
+        "write": true,
+        "edit": true
+      }
+    },
+    "performance-optimization": {
+      "description": "Performance profiling and optimization",
+      "model": "anthropic/claude-sonnet-4-20250514",
+      "prompt": "{file:./prompts/performance_optimization.txt}",
+      "tools": {
+        "write": true,
+        "edit": true
+      }
+    },
+    "devops-release": {
+      "description": "Build automation and deployment",
+      "model": "anthropic/claude-sonnet-4-20250514",
+      "prompt": "{file:./prompts/devops_release.txt}",
+      "tools": {
+        "write": true,
+        "edit": true,
+        "bash": true
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Business Empire: MBA Tycoon</string>
+    <string name="overview">Overview</string>
+    <string name="finance">Finance</string>
+    <string name="marketing">Marketing</string>
+    <string name="strategy">Strategy</string>
+    <string name="operations">Operations</string>
+    <string name="economics">Economics</string>
+    <string name="cash_balance">Cash Balance</string>
+    <string name="revenue">Revenue</string>
+    <string name="costs">Costs</string>
+    <string name="profit">Profit</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="save_game">Save Game</string>
+    <string name="load_game">Load Game</string>
+    <string name="new_game">New Game</string>
+    <string name="settings">Settings</string>
+</resources>
